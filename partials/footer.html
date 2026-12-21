@@ -1,0 +1,201 @@
+<footer id="footer">
+  <style>
+    #footer {
+      background: var(--brand-fg, #111111);
+      color: rgba(255,255,255,0.75);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      padding: 4rem 2rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    #footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--brand-accent, #1a4d8f);
+      opacity: 0.9;
+    }
+    #footer .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    #footer .footer-top {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    #footer .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    #footer .footer-brand-logo {
+      display: flex;
+      align-items: center;
+      margin-bottom: 0.25rem;
+    }
+    #footer .footer-brand p {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.6);
+      max-width: 30ch;
+      margin: 0;
+    }
+    #footer .footer-contact-block {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-top: 0.25rem;
+    }
+    #footer .footer-contact-block a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    #footer .footer-contact-block a:hover {
+      color: var(--brand-accent, #1a4d8f);
+    }
+    #footer .footer-col h4 {
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255,255,255,0.4);
+      margin: 0 0 1.25rem;
+      padding: 0;
+    }
+    #footer .footer-col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    #footer .footer-col ul li a {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    #footer .footer-col ul li a:hover {
+      color: var(--brand-accent, #1a4d8f);
+    }
+    #footer .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 2rem;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    #footer .footer-bottom-copy {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.35);
+      margin: 0;
+    }
+    #footer .footer-bottom-copy span {
+      color: var(--brand-accent, #1a4d8f);
+      opacity: 0.8;
+    }
+    #footer .footer-email-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.45rem 1rem;
+      border: 1px solid rgba(26,77,143,0.4);
+      border-radius: 100px;
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    #footer .footer-email-pill:hover {
+      border-color: var(--brand-accent, #1a4d8f);
+      color: rgba(255,255,255,0.9);
+    }
+    #footer .footer-email-pill svg {
+      flex-shrink: 0;
+      opacity: 0.7;
+    }
+    @media (max-width: 768px) {
+      #footer .footer-top {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      #footer .footer-brand p {
+        max-width: 100%;
+      }
+      #footer .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+    }
+    @media (max-width: 1024px) and (min-width: 769px) {
+      #footer .footer-top {
+        grid-template-columns: 1.2fr 1fr 1fr;
+        gap: 2rem;
+      }
+    }
+  </style>
+
+  <div class="footer-inner">
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <div class="footer-brand-logo">
+          <span style="font-weight:700;font-size:1.1rem;line-height:1;">ABC</span>
+        </div>
+        <p>Professional solutions delivered with precision. We help businesses grow through expertise, trust, and results-driven work.</p>
+        <div class="footer-contact-block">
+          <a href="mailto:abc@gmail.com" aria-label="Send us an email">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            abc@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#differentiators">Why Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get Started</h4>
+        <ul role="list">
+          <li><a href="#contact">Request a Consultation</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#about">Our Story</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-bottom-copy">
+        &copy; <script>document.write(new Date().getFullYear())</script> All rights reserved.
+        Built with <span>&#9679;</span> care.
+      </p>
+      <a href="mailto:abc@gmail.com" class="footer-email-pill" aria-label="Email us">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        abc@gmail.com
+      </a>
+    </div>
+  </div>
+</footer>
